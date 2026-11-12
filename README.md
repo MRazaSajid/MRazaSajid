@@ -1,5 +1,9 @@
-# 💫 About Me:
-🔭 I’m currently working on freelance web projects<br>👯 I’m looking to collaborate on any website development work<br>🤝 I’m looking for help with MongoDB & React.js<br>🌱 I’m currently learning React.js, Next.js, MongoDB<br>💬 Ask me about  .NET, C#, SQL, PHP, frontend websites<br>⚡ Fun fact I'm not working anywhere yet, but I'm ready to earn by building great websites
+# About Me:
+Full-stack web developer with freelance experience building responsive websites and web applications. Comfortable
+working across the MERN stack, PHP/Laravel and modern JavaScript, including the development of REST APIs,
+authentication features and database-driven functionality. Currently completing Aptech’s Advanced Diploma in Software &
+Web Engineering, with additional cybersecurity training from NED University. Focused on producing practical, user-friendly
+solutions and writing clear, maintainable code.
 
 
 ## 🌐 Socials:
